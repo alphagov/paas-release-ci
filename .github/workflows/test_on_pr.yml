@@ -39,7 +39,7 @@ jobs:
         run: pip install --user yamllint
 
       - name: Install Ruby
-        uses: ruby/setup-ruby@2654679fe7f7c29875c669398a8ec0791b8a64a1
+        uses: ruby/setup-ruby@2a7b30092b0caf9c046252510f9273b4875f3db9
 
       - name: Install bundle
         run: |
